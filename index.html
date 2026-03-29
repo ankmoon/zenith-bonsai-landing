@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zenith Bonsai - Nghệ thuật cây cảnh cao cấp</title>
+    <meta name="description" content="Khám phá bộ sưu tập cây cảnh và bonsai nghệ thuật từ Zenith Bonsai. Mang thiên nhiên vào không gian sống của bạn với phong cách sang trọng và tinh tế.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">ZENITH <span>BONSAI</span></div>
+            <ul class="nav-links">
+                <li><a href="#hero">Trang chủ</a></li>
+                <li><a href="#trending">Sản phẩm</a></li>
+                <li><a href="#story">Câu chuyện</a></li>
+                <li><a href="#contact" class="btn btn-outline">Tư vấn</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h1 class="fade-in">Nghệ thuật <br> kiến tạo <span>không gian xanh</span></h1>
+                    <p class="fade-in delay-1">Khám phá vẻ đẹp trường tồn của những tác phẩm bonsai nghệ thuật, được chăm sóc và tạo hình bởi tay nghề của những nghệ nhân hàng đầu.</p>
+                    <div class="hero-actions fade-in delay-2">
+                        <a href="#trending" class="btn btn-primary">Xem bộ sưu tập</a>
+                        <a href="#contact" class="btn btn-link">Nhận tư vấn ngay &raquo;</a>
+                    </div>
+                </div>
+                <div class="hero-visual fade-in">
+                    <div class="image-wrapper">
+                        <img src="assets/hero.png" alt="Bonsai nghệ thuật cao cấp">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span></span>
+            </div>
+        </section>
+
+        <section id="trending" class="trending">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Bộ sưu tập <span>Nổi bật</span></h2>
+                    <p>Những tác phẩm độc bản được săn đón bởi những người yêu cây cảnh tinh tế nhất.</p>
+                </div>
+                <div class="plant-grid">
+                    <div class="plant-card fade-in">
+                        <div class="plant-image">
+                            <img src="assets/plant1.png" alt="Monstera Deliciosa Variegata">
+                        </div>
+                        <div class="plant-info">
+                            <h3>Monstera Variegata</h3>
+                            <p class="price">3.500.000 VNĐ</p>
+                            <button class="btn btn-minimal">Tìm hiểu thêm</button>
+                        </div>
+                    </div>
+                    <div class="plant-card fade-in delay-1">
+                        <div class="plant-image">
+                            <img src="assets/plant2.png" alt="Japanese Maple Bonsai">
+                        </div>
+                        <div class="plant-info">
+                            <h3>Japanese Maple</h3>
+                            <p class="price">12.000.000 VNĐ</p>
+                            <button class="btn btn-minimal">Tìm hiểu thêm</button>
+                        </div>
+                    </div>
+                    <div class="plant-card fade-in delay-2">
+                        <div class="plant-image">
+                            <img src="assets/plant3.png" alt="Fiddle Leaf Fig">
+                        </div>
+                        <div class="plant-info">
+                            <h3>Fiddle Leaf Fig</h3>
+                            <p class="price">2.200.000 VNĐ</p>
+                            <button class="btn btn-minimal">Tìm hiểu thêm</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="story" class="story">
+            <div class="container story-content">
+                <div class="story-visual">
+                    <div class="story-image-stack">
+                        <img src="assets/hero.png" alt="Handcrafted bonsai">
+                    </div>
+                </div>
+                <div class="story-text">
+                    <span class="sub-title">VỀ CHÚNG TÔI</span>
+                    <h2>Hành trình <span>Tìm về Bản ngã</span></h2>
+                    <p>Tại Zenith Bonsai, chúng tôi tin rằng mỗi cái cây đều mang trong mình một linh hồn. Qua bàn tay của những nghệ nhân, chúng tôi không chỉ tạo ra cây cảnh, mà còn kể lại những câu chuyện về thời gian, sự kiên nhẫn và sự hài hòa giữa con người với thiên nhiên.</p>
+                    <p>Chúng tôi tập trung vào những dòng cây cao cấp, được tuyển chọn kỹ lưỡng và tạo tác theo đúng các quy chuẩn nghệ thuật bonsai truyền thống kết hợp với phong cách kiến trúc hiện đại.</p>
+                    <a href="#" class="btn btn-outline">Đọc thêm về chúng tôi</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h2>Sở hữu <span>Kiệt tác</span> ngay hôm nay</h2>
+                        <p>Để lại thông tin để được tư vấn chọn cây phù hợp với phong thủy và không gian nội thất của bạn. Đội ngũ chuyên gia của chúng tôi sẽ liên hệ lại trong vòng 24h.</p>
+                        <div class="benefits">
+                            <div class="benefit-item">
+                                <span class="icon">✓</span>
+                                <p>Tư vấn phong thủy miễn phí</p>
+                            </div>
+                            <div class="benefit-item">
+                                <span class="icon">✓</span>
+                                <p>Hướng dẫn chăm sóc chuyên nghiệp</p>
+                            </div>
+                            <div class="benefit-item">
+                                <span class="icon">✓</span>
+                                <p>Bảo hành cây 1 đổi 1 trong 30 ngày</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form-container">
+                        <form id="leadForm" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Họ và Tên</label>
+                                <input type="text" id="name" name="name" placeholder="Nguyễn Văn A" required>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Email</label>
+                                    <input type="email" id="email" name="email" placeholder="email@example.com" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Số điện thoại</label>
+                                    <input type="tel" id="phone" name="phone" placeholder="0987 654 321" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="category">Dòng cây quan tâm</label>
+                                <select id="category" name="category">
+                                    <option value="bonsai">Bonsai Nghệ Thuật</option>
+                                    <option value="indoor">Cây Cảnh Nội Thất</option>
+                                    <option value="rare">Cây Quý Hiếm</option>
+                                    <option value="gift">Quà Tặng Cao Cấp</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Lời nhắn (không bắt buộc)</label>
+                                <textarea id="message" name="message" rows="4" placeholder="Ví dụ: Tôi muốn tư vấn chọn cây cho phòng khách diện tích 30m2..."></textarea>
+                            </div>
+                            <button type="submit" id="submitBtn" class="btn btn-primary btn-block">Đăng ký ngay</button>
+                            <p id="formMessage" class="form-status"></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo">ZENITH <span>BONSAI</span></div>
+                    <p>Nâng tầm không gian sống của bạn bằng nghệ thuật thiên nhiên.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Khám phá</h4>
+                        <ul>
+                            <li><a href="#">Sản phẩm mới</a></li>
+                            <li><a href="#">Bonsai Mini</a></li>
+                            <li><a href="#">Dịch vụ chăm sóc</a></li>
+                        </ul>
+                    </div>
+                    <div class="link-group">
+                        <h4>Hỗ trợ</h4>
+                        <ul>
+                            <li><a href="#">Vận chuyển</a></li>
+                            <li><a href="#">Chính sách trả hàng</a></li>
+                            <li><a href="#">Câu hỏi thường gặp</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Zenith Bonsai. All rights reserved. Thiết kế bởi Antigravity.</p>
+                <div class="socials">
+                    <a href="#">FB</a>
+                    <a href="#">IG</a>
+                    <a href="#">YT</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
